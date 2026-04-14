@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Màu nền -->
+    <solid android:color="#7B74CEFF"/>
+
+    <!-- Bo góc -->
+    <corners android:radius="0dp"/>
+
+    <!-- Viền (border) -->
+    <stroke
+        android:width="3dp"
+        android:color="#88C5C5C5"/>
+
+</shape>

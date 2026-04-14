@@ -1,0 +1,26 @@
+{
+    "DF001": {
+        "deviceId": "DF001",
+        "name": "fan01",
+        "state": false,
+        "address": "c8:c9:a3:fa:4d:fe",
+        "type": "FAN",
+        "uuid": "abcd1234-5678-1234-5678-123456789abe"
+    },
+    "DL003": {
+        "deviceId": "DL003",
+        "name": "light03",
+        "state": false,
+        "address": "1C:69:20:A4:CC:F6",
+        "type": "LIGHT",
+        "uuid": "abcd1234-5678-1234-5678-123456789abc"
+    },
+    "DL004": {
+        "deviceId": "DL004",
+        "name": "light04",
+        "state": false,
+        "address": "08:92:72:85:78:9e",
+        "type": "LIGHT",
+        "uuid": "abcd1234-5678-1234-5678-123456789abd"
+    }
+}

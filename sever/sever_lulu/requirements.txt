@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sherpa-onnx
+soundfile
+scipy
+joblib
+google-genai
+numpy
+scikit-learn
+python-multipart

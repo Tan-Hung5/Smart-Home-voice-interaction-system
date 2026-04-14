@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical">
+
+    <!-- Icon WiFi -->
+    <ImageView
+        android:id="@+id/imgWifi"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_wifi"
+        app:tint="@android:color/darker_gray" />
+
+    <!-- Tên WiFi -->
+    <TextView
+        android:id="@+id/txtWifiName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:text="MyWifi_2.4G"
+        android:textSize="16sp"
+        android:textColor="@android:color/black" />
+
+    <!-- Icon khóa (wifi có mật khẩu) -->
+    <ImageView
+        android:id="@+id/imgLock"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@drawable/ic_lock"
+        android:visibility="gone"
+        app:tint="@android:color/darker_gray" />
+
+</LinearLayout>

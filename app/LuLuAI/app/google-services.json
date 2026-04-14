@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "774314995745",
+    "firebase_url": "https://studio-5300533536-76185-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "studio-5300533536-76185",
+    "storage_bucket": "studio-5300533536-76185.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:774314995745:android:c455fb2c40f6c64130f360",
+        "android_client_info": {
+          "package_name": "com.example.voiceassist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlO0uLfttzKUQHbsVrR2gpt9tA8OEw8Yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
